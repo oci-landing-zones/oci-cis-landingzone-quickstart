@@ -1186,7 +1186,9 @@ class CIS_Report:
         # Setting os_namespace based on home region
         try:
             if not (self.__os_namespace):
-                self.__os_namespace = self.__regions[self.__home_region]['os_client'].get_namespace().data
+                self.__os_namespace = self.__regions[self.__home_region]['os_client'].get_namespace(
+                    compartment_id=self.__tenancy.id
+                ).data
         except Exception as e:
             raise RuntimeError(
                 "Failed to get tenancy namespace." + str(e.args))
@@ -2116,7 +2118,8 @@ class CIS_Report:
 
         resp = oci.pagination.list_call_get_all_results(
             region_values['search_client'].search_resources,
-            search_details=search_details
+            search_details=search_details,
+            tenant_id=self.__tenancy.id
         )
         return getattr(resp, "data", []) or []
 

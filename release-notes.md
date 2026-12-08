@@ -3,7 +3,7 @@
 
 ## <a name="#3-5-1-fixes">Fixes and Updates</a>
 Fixes:
-- Fixed cross-tenancy resource discovery to search the destination tenancy for VCNs, volumes, buckets, and other resources, and resolved the destination Object Storage namespace only when writing reports to a bucket.
+- Fixed session token resource discovery to search the destination tenancy for VCNs, volumes, buckets, and other resources, and resolved the destination Object Storage namespace only when writing reports to a bucket.
 
 # November 13, 2026 Release Notes - 3.5.0
 1. [SQLite Output](#3-5-0-sqlite-output)

@@ -45,9 +45,9 @@ except Exception:
 
 csv.field_size_limit(2**31 - 1)
 
-RELEASE_VERSION = "3.5.0"
-PYTHON_SDK_VERSION = "2.191.0"
-UPDATED_DATE = "November 13, 2026"
+RELEASE_VERSION = "3.5.1"
+PYTHON_SDK_VERSION = "2.193.0"
+UPDATED_DATE = "December 8, 2026"
 
 
 ##########################################################################
